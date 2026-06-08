@@ -4,9 +4,10 @@ import 'bootstrap/dist/css/bootstrap.min.css';
 import 'bootstrap/dist/js/bootstrap.bundle.min';
 import Calculator from './calculator';
 
-function App() {
+function App() 
+{
   
-  return <Calculator/>
+  <Calculator/>
 }
 
 export default App;

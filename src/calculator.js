@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { evaluate } from "mathjs";
 
 function Calculator() {
   const [input, setInput] = useState("");
@@ -9,7 +10,7 @@ function Calculator() {
 
   const calculate = () => {
     try {
-      setInput(eval(input).toString());
+      setInput(evaluate(input).toString());
     } catch {
       setInput("Error");
     }
